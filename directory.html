@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Alumni Directory – UC TATI</title>
+  
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+  
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="index.html" aria-label="UC TATI Home">
+      <img src="assets/img/1.png" alt="UC TATI Logo">
+    </a>
+    <nav aria-label="Primary">
+      <button class="nav-toggle" aria-expanded="false" aria-controls="navmenu">☰</button>
+      <ul id="navmenu" class="nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="directory.html">Directory</a></li>
+        <li><a href="profile.html">Profile</a></li>
+        <li><a href="events.html">Events & News</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="sitemap.html">Sitemap</a></li>
+		  <li><a href="data structure.html">Data Structure</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+  <section class="hero">
+    <div class="container">
+      <h1>Alumni Directory</h1>
+      <p>Browse alumni by year or profession.</p>
+    </div>
+  </section>
+  <main class="container section">
+  
+<section>
+  <div class="directory-tools">
+    <input id="searchInput" type="search" placeholder="Search by name, year, or profession…" aria-label="Search alumni">
+    <select id="yearFilter" aria-label="Filter by graduation year">
+      <option value="">Year</option>
+      <option>1996</option><option>2007</option><option>2010</option><option>2012</option>
+    </select>
+    <select id="deptFilter" aria-label="Filter by field">
+      <option value="">Field</option>
+      <option>Industrial Automation</option><option>Networking</option><option>Graphic Design</option>
+    </select>
+  </div>
+  <div id="directoryGrid" class="directory-grid">
+    <!-- sample static cards -->
+    <article class="alumni" data-name="Dr. Lee Yun Li" data-year="1996" data-field="Industrial Automation">
+      <img src="assets/img/2.jpg" alt="Dr. Lee Yun Li">
+      <h3><a href="profile.html">Dr. Lee Yun Li</a></h3>
+      <p>Diploma in Industrial Automation (1996 - 1999) </p>
+    </article>
+    <article class="alumni" data-name="Tun Natasya Farhan Bt Wan Mohd Fadzil Zihni" data-year="2010" data-field="Graphic Design">
+      <img src="assets/img/3.jpg" alt="Tun Natasya Farhan Bt Wan Mohd Fadzil Zihni">
+      <h3><a href="profile2.html">Tun Natasya Farhan Bt Wan Mohd Fadzil Zihni</a></h3>
+      <p>Diploma in Graphic Design & Creative Media (2010–2012) </p>
+    </article>
+    <article class="alumni" data-name="Muhammad Azri Bin Omar" data-year="2007" data-field="Networking">
+      <img src="assets/img/4.jpg" alt="Muhammad Azri Bin Omar">
+      <h3><a href="profile3.html">Muhammad Azri Bin Omar</a></h3>
+      <p>Diploma in Networking Technologyr (2007–2010)</p>
+    </article>
+    <article class="alumni" data-name="Ashira Izzati Bt Al" data-year="2012" data-field="Graphic Design">
+      <img src="assets/img/5.jpg" alt="Ashira Izzati Bt Al">
+      <h3><a href="profile4.html">Ashira Izzati Bt Ali</a></h3>
+      <p>Diploma in Graphic Design & Creative Media (2012 - 2014)</p>
+    </article>
+  </div>
+</section>
+
+  </main>
+  
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <p>University College TATI (UC TATI)</p>
+      <p>Jalan Panchor, Teluk Kalong, 24000 Kemaman, Terengganu</p>
+      <p>Phone: 09-860 1000 • Email: <a href="mailto:pr@uctati.edu.my">pr@uctati.edu.my</a></p>
+    </div>
+    <div class="footer-links">
+      <h4>Connect</h4>
+      <ul>
+        <li><a href="https://www.tatiuc.edu.my/" target="_blank" rel="noopener">Official Website</a></li>
+        <li><a href="https://tatiuc.edu.my/alumni/" target="_blank" rel="noopener">Alumni Portal</a></li>
+        <li><a href="https://www.facebook.com/UCTATIofficial/" target="_blank" rel="noopener">Facebook</a></li>
+        <li><a href="https://www.instagram.com/uctati_official/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://www.youtube.com/@uctati_official" target="_blank" rel="noopener">YouTube</a></li>
+      </ul>
+    </div>
+    <div class="footer-newsletter">
+      <h4>Stay Updated</h4>
+      <p>Join our mailing list for alumni highlights and events.</p>
+      <form class="newsletter" onsubmit="event.preventDefault(); alert('Subscribed! (sample)');">
+        <input type="email" placeholder="Your email" aria-label="Email">
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+  </div>
+  <div class="copyright">© 2025 UC TATI. All Rights Reserved.</div>
+</footer>
+<a href="#" class="back-to-top" aria-label="Back to top">↑</a>
+<script src="script.js"></script>
+
+</body>
+</html>
